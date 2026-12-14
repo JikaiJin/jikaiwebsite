@@ -26,8 +26,8 @@ experience:
     company: Quantitative Research Intern
     company_url: ''
     location: Chicago, IL and New York, NY
-    date_start: '2025-06-15'
-    date_end: '2025-08-21'
+    date_start: '2026-06-15'
+    date_end: '2026-08-21'
     description: 
 
   - title: Meta
